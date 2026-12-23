@@ -1,6 +1,6 @@
 ![Project Logo](https://via.placeholder.com/150)
 
-# 🌟 DC: Age of Legends - Crisis Frontier
+# 🦹💫⚡💥 DC: Age of Legends - Crisis Frontier
 
 A DC themed isometric action-RPG
 
