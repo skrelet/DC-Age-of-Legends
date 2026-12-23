@@ -4,7 +4,7 @@
 
 A DC themed isometric action-RPG
 
-[![Contributors](https://img.shields.io/github/contributors/username/project.svg?style=flat-square) ](https://github.com/username/project/graphs/contributors)[![Stars](https://img.shields.io/github/stars/username/project.svg?style=flat-square) ](https://github.com/username/project/stargazers)[![Issues](https://img.shields.io/github/issues/username/project.svg?style=flat-square) ](https://github.com/username/project/issues)[![License](https://img.shields.io/github/license/username/project.svg?style=flat-square) ](https://github.com/username/project/blob/master/LICENSE)[![CI](https://img.shields.io/github/actions/workflow/status/username/project/ci.yml?style=flat-square)](https://github.com/username/project/actions)
+![Unity](https://img.shields.io/badge/Unity-2022.3-green?style=flat)
 
 [View Demo](#-demo) · [Report Bug](https://github.com/username/project/issues/new?labels=bug) · [Request Feature](https://github.com/username/project/issues/new?labels=enhancement)
 
