@@ -13,7 +13,6 @@ A DC themed isometric action-RPG
 ## 🚀 About DC: Age of Legends
 > **Action RPG developed in Unity**
 
-Write 2–3 sentences explaining:
 - An isometric action-RPG themed in DC universe. Pick a hero and fight through crisis in locations such as Gotham and Metropolis.
 Collect loot and gear to level up and take down enemies like Darkseid and Brainiac to name a few.
 
